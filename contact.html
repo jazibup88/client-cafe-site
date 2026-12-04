@@ -18,7 +18,7 @@
   <!-- Header: insert the logo here and link it to the Home page.
        Keep on every page. -->
        <div class="logo">
-       <img src="kanga-cafe-logo.png">
+       <a href="index.html"><img src="kanga-cafe-logo.png"></a>
         </div>
   </header>
 
@@ -38,9 +38,25 @@
   <main>
 
     <section>
-      <h1>Page Heading</h1>
-      <p>KangaCafe is a locally owned café located at 123 High Street, Bendigo VIC 3550. The café provides freshly made food, quality coffee, and a welcoming environment for students, workers, families, and visitors to the area. KangaCafe opened in 2019 and was established by two friends who wanted to create a community-focused café that serves affordable meals and great coffee using locally sourced ingredients where possible. </p>
-    </section>
+    <h2>Contact Us</h2>
+
+    <p><strong>Address:</strong> 123 High Street, Bendigo VIC 3550</p>
+    <p><strong>Phone:</strong> (03) 5432 1234</p>
+    <p><strong>Email:</strong> hello@kangacafe.com.au</p>
+
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4"></textarea><br><br>
+
+        <input type="submit" value="Send">
+    </form>
+</section>
 
   </main>
 
