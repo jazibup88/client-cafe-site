@@ -1,18 +1,3 @@
-/* =========================================================
-   KangaCafe - Stylesheet
-   =========================================================
-   This one file styles EVERY page of the website.
-   Each HTML page links to it in the <head> with:
-
-     <link rel="stylesheet" href="style.css">
-
-   Change a style here and it changes on all pages.
-   Keep this file in the same folder as your HTML files.
-   ========================================================= */
-
-/* =====================================================
-   COLOURS - change them here and the whole site updates
-   ===================================================== */
 :root {
   --main-colour: #2f5d50;    /* eucalyptus green - header, footer */
   --accent-colour: #e8b931;  /* wattle yellow - navigation bar */
@@ -21,9 +6,6 @@
   --light-text: #ffffff;     /* text on green areas */
 }
 
-/* =====================================================
-   BASIC PAGE SETUP
-   ===================================================== */
 * {
   box-sizing: border-box;
 }
@@ -45,16 +27,12 @@ img {
   max-width: 100%;
 }
 
-/* =====================================================
-   HEADER - logo and cafe name
-   ===================================================== */
 header {
-  background-color: var(--main-colour);
+  background-color: var(#2f5d50);
   padding: 15px 20px;
   text-align: center;
 }
 
-/* The logo is a link back to the Home page */
 .logo {
   display: block-flex;
   align-items: center;
@@ -76,11 +54,8 @@ header {
   font-weight: bold;
 }
 
-/* =====================================================
-   NAVIGATION BAR
-   ===================================================== */
 nav {
-  background-color: var(--accent-colour);
+  background-color: var(#e8b931);
 }
 
 nav ul {
@@ -101,22 +76,18 @@ nav a {
   font-weight: bold;
 }
 
-/* Highlight when the mouse is over a link */
 nav a:hover,
 nav a:focus {
   background-color: var(--main-colour);
   color: var(--light-text);
 }
 
-/* Highlight the page you are currently on */
 nav a.active {
   background-color: var(--main-colour);
   color: var(--light-text);
 }
 
-/* =====================================================
-   MAIN CONTENT AREA
-   ===================================================== */
+
 main {
   max-width: 1000px;
   margin: 0 auto;
@@ -128,10 +99,6 @@ section {
   margin-bottom: 40px;
 }
 
-/* =====================================================
-   ADD YOUR OWN STYLES BELOW
-   e.g. for tables, menu items, staff profiles and forms
-   ===================================================== */
 table {
   border-collapse: collapse;
   width: 100%;
@@ -196,9 +163,7 @@ input[type="submit"] {
   display: flex;
   align-items: center;
 }
-/* =====================================================
-   FOOTER
-   ===================================================== */
+
 footer {
   background-color: var(--main-colour);
   color: var(--light-text);
